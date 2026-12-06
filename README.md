@@ -90,6 +90,7 @@ Popular, highly-rated apps from the [Shopify App Store](https://apps.shopify.com
 
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) - Email, SMS and WhatsApp marketing platform with segmentation and automation built on customer data.
 - [Omnisend](https://apps.shopify.com/omnisend) - Combines email marketing, newsletters, SMS and popups to drive ecommerce sales.
+- [Poptin](https://apps.shopify.com/poptin) - Combines email campaigns and automations with signup popups, embedded forms and audience segmentation.
 - [Postscript](https://apps.shopify.com/postscript-sms-marketing) - SMS marketing platform for campaigns, automations and cart-recovery texts.
 - [Privy](https://apps.shopify.com/privy) - Grows email and SMS lists with popups and sends automated marketing messages.
 - [Shopify Email](https://apps.shopify.com/shopify-email) - Native Shopify email and SMS marketing tool for creating branded campaigns in one place.
