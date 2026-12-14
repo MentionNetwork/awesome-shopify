@@ -39,6 +39,7 @@ Everything for building on and selling with [Shopify](https://www.shopify.com) â
 
 ## CLI & Developer Tools
 
+- [EAA WCAG Action](https://github.com/limbslayer5/eaa-wcag-action) - Zero-dependency MIT CLI and GitHub Action for checking storefront HTML builds and live URLs against 14 WCAG 2.2 AA and EU EAA rules.
 - [Shopify CLI](https://github.com/Shopify/cli) - Official command-line tool to build apps, themes and Hydrogen storefronts.
 - [Shopify Functions](https://shopify.dev/docs/apps/build/functions) - Serverless backend logic to customize business logic such as discounts and checkout.
 - [Shopify Polaris](https://polaris.shopify.com) - Shopify's design system and component guidance for building admin app UIs.
