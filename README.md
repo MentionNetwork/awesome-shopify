@@ -174,6 +174,7 @@ Popular, highly-rated apps from the [Shopify App Store](https://apps.shopify.com
 
 ## Learning Resources
 
+- [EcomStoreLaunch](https://ecomstorelaunch.com/) - First-store learning guides with a launch checklist and interactive estimates for Shopify fees and first-year costs.
 - [Liquid Storefronts for Theme Developers](https://www.shopifyacademy.com/path/liquid-storefronts-for-theme-developers) - Structured Shopify Academy learning path teaching theme development with Liquid.
 - [Shopify Academy](https://www.shopifyacademy.com) - Free courses and credential assessments across selling, marketing and store building.
 - [Shopify Learn](https://www.shopify.com/learn) - Free educational hub of guided courses and tutorials for merchants and developers.
