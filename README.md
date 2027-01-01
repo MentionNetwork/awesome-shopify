@@ -39,6 +39,7 @@ Everything for building on and selling with [Shopify](https://www.shopify.com) â
 
 ## CLI & Developer Tools
 
+- [EU Packaging EPR Toolkit](https://github.com/ww1049282751/eu-packaging-epr-toolkit) - Open-source MIT CLI and EU 97/129/EC packaging datasets for offline Shopify order CSV auditing (DE LUCID, FR CITEO, EU PPWR).
 - [Shopify CLI](https://github.com/Shopify/cli) - Official command-line tool to build apps, themes and Hydrogen storefronts.
 - [Shopify Functions](https://shopify.dev/docs/apps/build/functions) - Serverless backend logic to customize business logic such as discounts and checkout.
 - [Shopify Polaris](https://polaris.shopify.com) - Shopify's design system and component guidance for building admin app UIs.
